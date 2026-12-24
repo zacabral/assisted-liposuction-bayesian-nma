@@ -1,0 +1,9 @@
+study,year,responders,sampleSize,treatment
+Triana2009,2009,337,16874,SAL
+Triana2009,2009,6,307,UAL_SAL
+Triana2009,2009,23,1145,LAL_SAL
+Branas2013,2013,4,330,LAL_SAL
+Branas2013,2013,3,100,SAL
+Ibrahiem2022,2022,1,53,UAL_RFAL_SAL
+Ibrahiem2022,2022,3,66,UAL_Plasma_SAL
+Ibrahiem2022,2022,5,57,UAL_SAL

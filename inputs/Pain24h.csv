@@ -1,0 +1,7 @@
+study,year,mean,std.dev,sampleSize,treatment
+Prado2006,2006,5.70,0.90,25,LAL_SAL
+Prado2006,2006,6.80,0.80,25,SAL
+Araco2007,2007,2.00,1.00,32,WAL_SAL
+Araco2007,2007,4.90,1.50,28,SAL
+Nagy2012,2012,2.60,0.80,20,UAL_SAL
+Nagy2012,2012,2.40,0.80,20,SAL

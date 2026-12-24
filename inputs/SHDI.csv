@@ -1,0 +1,3 @@
+study,year,mean,std.dev,sampleSize,treatment
+Karmo2001,2001,0.37,0.24,38,UAL_SAL
+Karmo2001,2001,0.32,0.31,37,SAL
